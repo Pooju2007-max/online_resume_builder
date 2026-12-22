@@ -86,16 +86,7 @@ function showPreview() {
         data[field] = document.getElementById(field).value.trim();
     });
     // Check all inputs before saving
-const validationError = validateResume(data);
 
-if (validationError) {
-    alert(validationError);
-    message.textContent = "⚠ " + validationError;
-    message.style.color = "red";
-    return;
-}
-
-message.style.color = "green";
 
     setText("p_name", data.full_name || "Your Name");
 
@@ -148,6 +139,16 @@ form.addEventListener("submit", async function(event) {
     fields.forEach(field => {
         data[field] = document.getElementById(field).value.trim();
     });
+    const validationError = validateResume(data);
+
+if (validationError) {
+    alert(validationError);
+    message.textContent = "⚠ " + validationError;
+    message.style.color = "red";
+    return;
+}
+
+message.style.color = "green";
 
     const resumeData = {};
 
