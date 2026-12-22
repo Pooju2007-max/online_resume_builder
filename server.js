@@ -12,7 +12,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use(express.static(path.join(__dirname, "public")));
 
-const db = mysql.createConnection({
+const db = mysql.createPool({
     host: process.env.DB_HOST,
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
@@ -20,16 +20,14 @@ const db = mysql.createConnection({
     port: Number(process.env.DB_PORT),
     ssl: {
         minVersion: "TLSv1.2"
-    }
+    },
+    waitForConnections: true,
+    connectionLimit: 5,
+    maxIdle: 2,
+    idleTimeout: 60000,
+    queueLimit: 0
 });
-db.connect((err) => {
-    if (err) {
-        console.log("Database connection failed:", err.message);
-        return;
-    }
 
-    console.log("MySQL database connected successfully!");
-});
 
 // Save resume
 app.post("/api/resumes", (req, res) => {
