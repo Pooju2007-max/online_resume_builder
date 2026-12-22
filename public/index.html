@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeCraft | Online Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Resume<span>Craft.</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#builder">dashboard</a>
+            <a href="#preview-section">Preview</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="badge">YOUR CAREER STARTS HERE</span>
+
+            <h1>Build Your Future.<br>
+                Create Your <span>Perfect Resume.</span>
+            </h1>
+
+            <p>
+                Create a professional resume in minutes.
+                Highlight your skills, education and achievements
+                with our easy-to-use resume builder.
+            </p>
+
+            <a href="#builder" class="hero-btn">
+                Create My Resume →
+            </a>
+
+        </div>
+
+        <div class="hero-card">
+            <div class="card-top">
+                <div class="avatar">RC</div>
+                <div>
+                    <h3>Your Professional Resume</h3>
+                    <p>Ready for new opportunities</p>
+                </div>
+            </div>
+
+            <div class="line"></div>
+            <div class="fake-line"></div>
+            <div class="fake-line short"></div>
+
+            <h4>EDUCATION</h4>
+            <div class="fake-line"></div>
+
+            <h4>SKILLS</h4>
+            <div class="skill-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <div class="feature">
+            <h3>01</h3>
+            <h4>Easy to Create</h4>
+            <p>Simple form to enter your details.</p>
+        </div>
+
+        <div class="feature">
+            <h3>02</h3>
+            <h4>Live Preview</h4>
+            <p>See your resume while creating it.</p>
+        </div>
+
+        <div class="feature">
+            <h3>03</h3>
+            <h4>Save & Download</h4>
+            <p>Save your resume and print it as PDF.</p>
+        </div>
+
+    </section>
+
+    <!-- Resume Builder -->
+    <main class="builder" id="builder">
+
+        <div class="section-heading">
+            <span>RESUME BUILDER</span>
+            <h2>your resume dashboard</h2>
+            <p>Fill in the details below to build your resume.</p>
+            <!-- DASHBOARD STATISTICS -->
+<div class="dashboard-stats">
+
+    <div class="stat-card">
+        <div class="stat-icon">📄</div>
+        <h3 id="totalResumes">0</h3>
+        <p>Saved Resumes</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">🎨</div>
+        <h3>4</h3>
+        <p>Professional Templates</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">⚡</div>
+        <h3>100%</h3>
+        <p>Customizable</p>
+    </div>
+
+</div>
+        </div>
+
+        <div class="builder-layout">
+
+            <!-- Form -->
+            <div class="form-card">
+
+                <form id="resumeForm">
+
+                    <h3>👤 Personal Information</h3>
+
+                    <label>Full Name *</label>
+                    <input type="text" id="full_name"
+                        placeholder="Enter your full name" required>
+
+                    <label>Email Address *</label>
+                    <input type="email" id="email"
+                        placeholder="example@gmail.com" required>
+
+                    <label>Phone Number *</label>
+                    <input type="tel" id="phone"
+                        placeholder="Enter phone number" required>
+
+                    <label>City / Location</label>
+                    <input type="text" id="location"
+                        placeholder="Your city">
+
+                    <label>LinkedIn Profile</label>
+                    <input type="url" id="linkedin"
+                        placeholder="https://linkedin.com/in/yourprofile">
+
+                    <label>GitHub / Portfolio</label>
+                    <input type="url" id="portfolio"
+                        placeholder="https://github.com/yourprofile">
+
+                    <div class="divider"></div>
+
+                    <h3>✍️ Professional Summary</h3>
+
+                    <textarea id="summary"
+                        placeholder="Write a short professional introduction..."></textarea>
+
+                    <label>Career Objective</label>
+
+                    <textarea id="objective"
+                        placeholder="Describe your career goals..."></textarea>
+
+                    <div class="divider"></div>
+
+                    <h3>🎓 Education</h3>
+
+                    <textarea id="education"
+                        placeholder="Degree / Course:
+College Name:
+Year of Passing:
+CGPA / Percentage:"></textarea>
+
+                    <div class="divider"></div>
+
+                    <h3>💼 Work Experience / Internship</h3>
+
+                    <textarea id="experience"
+                        placeholder="Job Title:
+Company Name:
+Duration:
+Responsibilities:"></textarea>
+
+                    <div class="divider"></div>
+
+                    <h3>🚀 Projects</h3>
+
+                    <textarea id="projects"
+                        placeholder="Project Name:
+Description:
+Technologies Used:
+Your Contribution:"></textarea>
+
+                    <div class="divider"></div>
+
+                    <h3>💻 Technical Skills</h3>
+
+                    <textarea id="technical"
+                        placeholder="HTML, CSS, JavaScript, Python, Java..."></textarea>
+
+                    <label>Soft Skills</label>
+
+                    <textarea id="soft"
+                        placeholder="Communication, Teamwork, Leadership..."></textarea>
+
+                    <div class="divider"></div>
+
+                    <h3>🏆 Certifications</h3>
+
+                    <textarea id="certifications"
+                        placeholder="Certificate Name:
+Issuing Organization:
+Year:"></textarea>
+
+                    <label>Achievements</label>
+
+                    <textarea id="achievements"
+                        placeholder="Awards, competitions, accomplishments..."></textarea>
+
+                    <div class="divider"></div>
+
+                    <h3>🌐 Additional Information</h3>
+
+                    <label>Languages Known</label>
+
+                    <textarea id="languages"
+                        placeholder="English, Hindi, Kannada..."></textarea>
+
+                    <label>Activities / Volunteering</label>
+
+                    <textarea id="activities"
+                        placeholder="Clubs, volunteering, extracurricular activities..."></textarea>
+
+                    <button type="submit" class="save-btn">
+                        Save My Resume
+                    </button>
+
+                    <button type="button" id="previewButton"
+                        class="preview-btn">
+                        Update Resume Preview
+                    </button>
+
+                    <p id="message"></p>
+
+                </form>
+
+            </div>
+
+            <!-- Preview -->
+            <div class="preview-container" id="preview-section">
+
+                <div class="preview-heading">
+                    <h3>Live Resume Preview</h3>
+                     <select id="templateSelect">
+                        <option value="classic">Classic Template</option>
+                        <option value="modern">Modern Template</option>
+                        <option value="minimal">Minimal Template</option>
+                        <option value="professional">Professional Blue</option>
+                    </select>
+                </div>
+
+                <div id="preview" class="resume-paper">
+
+                    <h1 id="p_name">Your Name</h1>
+
+                    <p id="p_contact">
+                        Email | Phone | Location
+                    </p>
+
+                    <div class="resume-line"></div>
+
+                    <section class="resume-section">
+                        <h3>PROFESSIONAL SUMMARY</h3>
+                        <p id="p_summary">Your professional summary will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>CAREER OBJECTIVE</h3>
+                        <p id="p_objective">Your career objective will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>EDUCATION</h3>
+                        <p id="p_education">Your education details will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>WORK EXPERIENCE</h3>
+                        <p id="p_experience">Your experience will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>PROJECTS</h3>
+                        <p id="p_projects">Your projects will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>TECHNICAL SKILLS</h3>
+                        <p id="p_technical">Your technical skills will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>SOFT SKILLS</h3>
+                        <p id="p_soft">Your soft skills will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>CERTIFICATIONS</h3>
+                        <p id="p_certifications">Your certifications will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>ACHIEVEMENTS</h3>
+                        <p id="p_achievements">Your achievements will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>LANGUAGES</h3>
+                        <p id="p_languages">Your languages will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>ACTIVITIES & VOLUNTEERING</h3>
+                        <p id="p_activities">Your activities will appear here.</p>
+                    </section>
+
+                    <section class="resume-section">
+                        <h3>PROFILES</h3>
+                        <p id="p_profiles">LinkedIn and Portfolio links will appear here.</p>
+                    </section>
+
+                </div>
+
+                <button class="download-btn"
+                    type="button"
+                    onclick="window.print()">
+                    Download / Print Resume
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Saved Resumes -->
+    <section class="saved-section">
+
+        <h2>Your Saved Resumes</h2>
+
+        <p>Access resumes saved in your database.</p>
+
+        <button id="loadResumes" class="save-btn">
+            View Saved Resumes
+        </button>
+
+        <div id="savedResumes"></div>
+
+    </section>
+
+    <footer>
+        <h3>ResumeCraft.</h3>
+        <p>Create your future with a professional resume.</p>
+        <p>© 2026 ResumeCraft. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
